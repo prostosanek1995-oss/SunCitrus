@@ -1,0 +1,228 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Sun Citrus — все ссылки</title>
+<meta name="description" content="Все ссылки Sun Citrus в одном месте: ВК, MAX, Telegram, Дзен, YouTube, Rutube, сайт и телефон.">
+
+<!-- QR-код библиотека -->
+<script src="https://cdn.jsdelivr.net/npm/qrcodejs@1.0.0/qrcode.min.js"></script>
+
+<style>
+  :root {
+    --bg1: #fff7e6;
+    --bg2: #ffe0b2;
+    --accent: #ff8c42;
+    --accent-dark: #e56b1f;
+    --card: #ffffff;
+    --text: #2b2b2b;
+    --muted: #7a7a7a;
+  }
+
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+
+  body {
+    font-family: 'Segoe UI', 'Roboto', system-ui, -apple-system, sans-serif;
+    background: linear-gradient(135deg, var(--bg1) 0%, var(--bg2) 100%);
+    min-height: 100vh;
+    color: var(--text);
+    padding: 24px 16px 48px;
+    display: flex;
+    justify-content: center;
+  }
+
+  .wrap { width: 100%; max-width: 480px; }
+
+  .header { text-align: center; margin-bottom: 24px; }
+
+  /* --- ИЗМЕНЕНИЕ: стиль для картинки-логотипа --- */
+  .logo-img {
+    width: 140px;          /* размер логотипа */
+    height: auto;
+    margin: 0 auto 14px;
+    display: block;
+    filter: drop-shadow(0 8px 16px rgba(255, 140, 66, .35)); /* мягкая тень */
+  }
+
+  h1 { font-size: 26px; font-weight: 800; letter-spacing: -.5px; }
+
+  .subtitle { color: var(--muted); font-size: 14px; margin-top: 6px; }
+
+  .links { display: flex; flex-direction: column; gap: 12px; margin-bottom: 28px; }
+
+  .link {
+    display: flex; align-items: center; gap: 14px;
+    padding: 14px 18px; background: var(--card);
+    border-radius: 16px; text-decoration: none; color: var(--text);
+    font-weight: 600; font-size: 15px;
+    box-shadow: 0 4px 14px rgba(0,0,0,.06);
+    transition: transform .15s ease, box-shadow .15s ease;
+    border: 1px solid rgba(0,0,0,.04);
+  }
+
+  .link:hover { transform: translateY(-2px); box-shadow: 0 8px 22px rgba(255, 140, 66, .28); }
+  .link:active { transform: scale(.98); }
+
+  .icon {
+    width: 38px; height: 38px; border-radius: 12px;
+    display: flex; align-items: center; justify-content: center;
+    font-size: 20px; flex-shrink: 0; color: #fff;
+  }
+
+  .icon.vk      { background: #0077FF; }
+  .icon.max     { background: linear-gradient(135deg, #7b2ff7, #f107a3); }
+  .icon.tg      { background: #229ED9; }
+  .icon.dzen    { background: #000; }
+  .icon.site    { background: #ff8c42; }
+  .icon.phone   { background: #34c759; }
+  .icon.youtube { background: #FF0000; }
+  .icon.rutube  { background: #14191F; }
+
+  .link-text { flex: 1; }
+
+  .link-text small {
+    display: block; font-weight: 400; font-size: 12px;
+    color: var(--muted); margin-top: 2px;
+  }
+
+  .arrow { color: var(--muted); font-size: 18px; transition: transform .15s ease; }
+  .link:hover .arrow { transform: translateX(3px); }
+
+  .qr-block {
+    background: var(--card); border-radius: 20px; padding: 22px;
+    text-align: center; box-shadow: 0 6px 20px rgba(0,0,0,.07);
+  }
+
+  .qr-block h2 { font-size: 16px; margin-bottom: 4px; }
+  .qr-block p { font-size: 13px; color: var(--muted); margin-bottom: 14px; }
+
+  #qrcode {
+    display: inline-block; padding: 10px;
+    background: #fff; border-radius: 14px;
+  }
+
+  #qrcode img, #qrcode canvas {
+    display: block; width: 160px; height: 160px;
+  }
+
+  .footer { text-align: center; margin-top: 24px; font-size: 12px; color: var(--muted); }
+  .footer a { color: var(--accent-dark); text-decoration: none; }
+</style>
+</head>
+<body>
+
+<div class="wrap">
+
+  <div class="header">
+    <!-- --- ИЗМЕНЕНИЕ: вместо эмодзи теперь картинка --- -->
+    <img src="logo.png" alt="Sun Citrus" class="logo-img">
+    
+    <h1>Sun Citrus</h1>
+    <div class="subtitle">Все ссылки в одном месте</div>
+  </div>
+
+  <div class="links">
+
+    <a class="link" href="https://vk.ru/id562891139" target="_blank" rel="noopener">
+      <span class="icon vk">VK</span>
+      <span class="link-text">Личная страница ВК<small>ВКонтакте</small></span>
+      <span class="arrow">→</span>
+    </a>
+
+    <a class="link" href="https://vk.ru/club189054207" target="_blank" rel="noopener">
+      <span class="icon vk">VK</span>
+      <span class="link-text">Группа ВК<small>ВКонтакте</small></span>
+      <span class="arrow">→</span>
+    </a>
+
+    <a class="link" href="https://vk.me/join//8qXq5yJfST2FdlOhGl3v_6C1ZgjYKo1o6Y=" target="_blank" rel="noopener">
+      <span class="icon vk">VK</span>
+      <span class="link-text">Чат ВК<small>ВКонтакте</small></span>
+      <span class="arrow">→</span>
+    </a>
+
+    <a class="link" href="https://max.ru/join/uSjTymJ_NnZ09qAElxdRlYoihaPXCnjIpUdO0TtdnuQ" target="_blank" rel="noopener">
+      <span class="icon max">M</span>
+      <span class="link-text">Канал MAX<small>MAX</small></span>
+      <span class="arrow">→</span>
+    </a>
+
+    <a class="link" href="https://max.ru/join/_V-2skP77Z6miQrxRqOhyckSXzO83TFQDHZoirjMfqw" target="_blank" rel="noopener">
+      <span class="icon max">M</span>
+      <span class="link-text">Чат MAX<small>MAX</small></span>
+      <span class="arrow">→</span>
+    </a>
+
+    <a class="link" href="https://t.me/Suncitrus" target="_blank" rel="noopener">
+      <span class="icon tg">✈</span>
+      <span class="link-text">Telegram-канал<small>Telegram</small></span>
+      <span class="arrow">→</span>
+    </a>
+
+    <a class="link" href="https://t.me/Suncitrus23" target="_blank" rel="noopener">
+      <span class="icon tg">✈</span>
+      <span class="link-text">Telegram-чат<small>Telegram</small></span>
+      <span class="arrow">→</span>
+    </a>
+
+    <a class="link" href="https://dzen.ru/id/63c5d265b91c2c52da58fb59?share_to=link" target="_blank" rel="noopener">
+      <span class="icon dzen">Д</span>
+      <span class="link-text">Дзен<small>Канал на Дзен</small></span>
+      <span class="arrow">→</span>
+    </a>
+
+    <a class="link" href="https://youtube.com/@vikavulah?si=YX1hU_5wMx5olnms" target="_blank" rel="noopener">
+      <span class="icon youtube">▶</span>
+      <span class="link-text">YouTube<small>Видеоканал</small></span>
+      <span class="arrow">→</span>
+    </a>
+
+    <a class="link" href="https://rutube.ru/channel/41349452/videos/" target="_blank" rel="noopener">
+      <span class="icon rutube">R</span>
+      <span class="link-text">Rutube<small>Видеоканал</small></span>
+      <span class="arrow">→</span>
+    </a>
+
+    <a class="link" href="https://suncitrus.ru/" target="_blank" rel="noopener">
+      <span class="icon site">🌐</span>
+      <span class="link-text">Сайт с продукцией<small>suncitrus.ru</small></span>
+      <span class="arrow">→</span>
+    </a>
+
+    <a class="link" href="tel:+79180284024">
+      <span class="icon phone">📞</span>
+      <span class="link-text">Позвонить<small>+7 918 028-40-24</small></span>
+      <span class="arrow">→</span>
+    </a>
+
+  </div>
+
+  <div class="qr-block">
+    <h2>QR-код страницы</h2>
+    <p>Отсканируй, чтобы сохранить все ссылки</p>
+    <div id="qrcode"></div>
+  </div>
+
+  <div class="footer">
+    © <span id="year"></span> Sun Citrus · <a href="https://suncitrus.ru/" target="_blank" rel="noopener">suncitrus.ru</a>
+  </div>
+
+</div>
+
+<script>
+  document.getElementById('year').textContent = new Date().getFullYear();
+
+  const pageUrl = window.location.href;
+  new QRCode(document.getElementById('qrcode'), {
+    text: pageUrl,
+    width: 160,
+    height: 160,
+    colorDark: '#2b2b2b',
+    colorLight: '#ffffff',
+    correctLevel: QRCode.CorrectLevel.H
+  });
+</script>
+
+</body>
+</html>
